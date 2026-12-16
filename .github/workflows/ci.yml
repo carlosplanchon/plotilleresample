@@ -23,7 +23,7 @@ jobs:
         with:
           enable-cache: true
       - name: Ruff
-        run: uvx ruff@0.16.6 check
+        run: uvx ruff@0.17.7 check
 
   test:
     runs-on: ubuntu-latest
